@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "generate-data",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["generate_data.py"],
+      "port": 0
+    },
+    {
+      "name": "cmake-build",
+      "runtimeExecutable": "cmake",
+      "runtimeArgs": ["--build", "build", "--config", "Release"],
+      "port": 0
+    },
+    {
+      "name": "dmdc-rom-auto",
+      "runtimeExecutable": "./build/Release/dmdc_rom",
+      "runtimeArgs": ["--data", "data/data.csv"],
+      "port": 0
+    },
+    {
+      "name": "dmdc-rom-sweep",
+      "runtimeExecutable": "./build/Release/dmdc_rom",
+      "runtimeArgs": ["--data", "data/data.csv", "--sweep", "--sweep_max", "48"],
+      "port": 0
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+*.obj
+*.exe
+*.lib
+*.dll
+*.so
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.make
+
+# IDE
+.vscode/
+.idea/
+*.vcxproj
+*.sln
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Temporary
+*.tmp
+*.bak
+*.log

@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3 -c \"import numpy; print\\(numpy.__version__\\)\")",
+      "Bash(python -c \"import numpy; print\\(numpy.__version__\\)\")",
+      "Bash(python generate_data.py)",
+      "Bash(cmake -S . -B build -DCMAKE_BUILD_TYPE=Release)",
+      "Bash(where cmake:*)",
+      "Read(//c/Program Files/CMake/bin/**)",
+      "Read(//c/Program Files \\(x86\\)/Microsoft Visual Studio/**)",
+      "Bash(cmd.exe /c \"where cmake\")",
+      "Read(//c//**)",
+      "Read(//c/msys64/mingw64/bin/**)",
+      "Read(//c/tools/cmake/bin/**)",
+      "Read(//c/Program Files/**)",
+      "Bash(where.exe g++)",
+      "Bash(where.exe cl:*)",
+      "Bash(where.exe gcc:*)",
+      "Bash(where.exe clang++)",
+      "Bash(ls \"/c/Program Files \\(x86\\)/Microsoft Visual Studio/\")"
+    ]
+  }
+}
